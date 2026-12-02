@@ -1,2 +1,4 @@
 ﻿gates_sim
 gates.vcd
+*_test
+*.vcd
